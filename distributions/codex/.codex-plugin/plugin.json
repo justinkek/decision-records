@@ -1,0 +1,10 @@
+{
+	"name": "decision-records",
+	"version": "0.1.0",
+	"description": "Write architecture decision records the same way in every project.",
+	"hooks": "./hooks/hooks.json",
+	"interface": {
+		"displayName": null,
+		"shortDescription": "Write architecture decision records the same way in every project."
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "decision-records",
+	"description": "Write architecture decision records the same way in every project.",
+	"owner": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"plugins": [
+		{
+			"name": "decision-records",
+			"source": "./distributions/claude",
+			"description": "Write architecture decision records the same way in every project."
+		}
+	]
+}

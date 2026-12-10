@@ -1,0 +1,16 @@
+{
+	"name": "decision-records",
+	"interface": {
+		"displayName": "decision-records",
+		"shortDescription": "Write architecture decision records the same way in every project."
+	},
+	"plugins": [
+		{
+			"name": "decision-records",
+			"source": {
+				"source": "local",
+				"path": "./distributions/codex"
+			}
+		}
+	]
+}
