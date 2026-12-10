@@ -1,14 +1,29 @@
 {
-  "name": "decision-records",
-  "version": "0.2.0",
-  "description": "Write architecture decision records the same way in every project.",
-  "author": {
-    "name": "Justin Kek",
-    "email": "justinkekjq@gmail.com"
-  },
-  "license": "MIT",
-  "repository": "justinkek/decision-records",
-  "ai-plugin-sdk": {
-    "version": "0.15.0"
-  }
+	"name": "decision-records",
+	"version": "0.2.0",
+	"description": "Write architecture decision records the same way in every project.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"repository": "justinkek/decision-records",
+	"ai-plugin-sdk": {
+		"version": "0.15.0"
+	},
+	"ships": [
+		"rules"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		]
+	},
+	"settings": {
+		"CONSEQUENCES": {
+			"kind": "switch",
+			"default": "off",
+			"says": "whether an ADR carries the Positive consequences and Negative consequences sections"
+		}
+	}
 }

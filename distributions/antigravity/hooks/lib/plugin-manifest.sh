@@ -13,6 +13,7 @@ plugin_setting_default() {
     UPDATE_CHECK) printf '%s' 'on' ;;
     UPDATE_CHECK_DAYS) printf '%s' '1' ;;
     VERSION_SOURCE) printf '%s' 'https://raw.githubusercontent.com/justinkek/decision-records/main/package.json' ;;
+    CONSEQUENCES) printf '%s' 'off' ;;
   esac
 }
 
@@ -22,6 +23,7 @@ plugin_setting_kind() {
     UPDATE_CHECK) printf '%s' 'switch' ;;
     UPDATE_CHECK_DAYS) printf '%s' 'count' ;;
     VERSION_SOURCE) printf '%s' 'text' ;;
+    CONSEQUENCES) printf '%s' 'switch' ;;
   esac
 }
 
@@ -37,10 +39,12 @@ plugin_hook_on() {
 
 plugin_session_start_hooks() {
   :
+  printf '%s\n' 'load-rules.sh'
 }
 
 plugin_shipped_as() {
   case "$1" in
+    rules) printf '%s' sdk-rules ;;
     *) printf '%s' "$1" ;;
   esac
 }
