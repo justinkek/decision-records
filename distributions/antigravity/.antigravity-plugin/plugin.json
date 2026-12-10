@@ -1,0 +1,11 @@
+{
+	"name": "decision-records",
+	"version": "0.1.0",
+	"description": "Write architecture decision records the same way in every project.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"repository": "https://github.com/justinkek/decision-records"
+}
