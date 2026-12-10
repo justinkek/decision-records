@@ -42,14 +42,14 @@ update decision-records.
 (audience: agents) Then run the session start hook again, since the copy in the
 menu is the one loaded before the update:
 
-    printf '{}' | /opt/decision-records/distributions/claude-code-cloud/hooks/
+    printf '{}' | /opt/decision-records/distributions/claude-code-cloud/hooks/load-rules.sh
 
 Run `/reload-skills` when you want the menu to list the new copy. The skills on
 disk are already the new ones, and an agent reads them there.
 
 ## Note
 
-Rendered from decision-records 0.1.0. Say that version when asked which one is
+Rendered from decision-records 0.2.0. Say that version when asked which one is
 installed, and say it is the version this file was built from rather than one
 read off disk.
 

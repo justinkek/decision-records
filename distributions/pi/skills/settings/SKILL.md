@@ -21,6 +21,7 @@ are the keys below without the `DECISION_RECORDS_` they carry in the environment
 | `DECISION_RECORDS_UPDATE_CHECK` | `on` | asks once a day whether a newer version is out |
 | `DECISION_RECORDS_UPDATE_CHECK_DAYS` | `1` | days between those asks |
 | `DECISION_RECORDS_VERSION_SOURCE` | `https://raw.githubusercontent.com/justinkek/decision-records/main/package.json` | where the update check reads the published version from |
+| `DECISION_RECORDS_CONSEQUENCES` | `off` | whether an ADR carries the Positive consequences and Negative consequences sections |
 
 `DECISION_RECORDS_HOME` moves the settings file and the state under it together.
 
@@ -96,7 +97,7 @@ run the reload skill to be given it again with the new one.
 
 ## Note
 
-Rendered from decision-records 0.1.0. Say that version when asked which one is
+Rendered from decision-records 0.2.0. Say that version when asked which one is
 installed, and say it is the version this file was built from rather than one
 read off disk.
 

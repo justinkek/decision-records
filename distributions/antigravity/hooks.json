@@ -1,9 +1,23 @@
 {
 	"decision-records": {
+		"SessionStart": [
+			{
+				"type": "command",
+				"command": "bash \"./antigravity-hook.sh\" SessionStart \"load-rules.sh\""
+			},
+			{
+				"type": "command",
+				"command": "bash \"./antigravity-hook.sh\" SessionStart \"mark-session-started.sh\""
+			}
+		],
 		"PreInvocation": [
 			{
 				"type": "command",
 				"command": "bash \"./antigravity-hook.sh\" UserPromptSubmit \"note-a-new-version.sh\""
+			},
+			{
+				"type": "command",
+				"command": "bash \"./antigravity-hook.sh\" UserPromptSubmit \"print-session-start-if-missed.sh\""
 			},
 			{
 				"type": "command",

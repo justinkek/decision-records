@@ -32,7 +32,7 @@ If the ADR directory has no `TEMPLATE.md` / `INSTRUCTIONS.md`, copy them verbati
 2. Draft the ADR to a new file named `adr-YYYY-MM-DD-<slug>.md` (today's date).
 3. Follow the conventions strictly. The rules most often gotten wrong:
    - **One decision per ADR.** If a second decision keeps creeping in, stop and propose a separate ADR.
-   - **Problem Statement is a single sentence** naming the decision needed, in plain language a non-technical reader could follow.
+   - **Decision Required is a single sentence** in the form `Decide [what] so that [why].`, in plain language a non-technical reader could follow.
    - **Context is a separate section** providing background, constraints, and why this decision matters.
    - **Keep sections pure** — drivers are criteria only; options are described only (no verdicts, no evaluative language); verdicts live in Evaluation and Decision Outcome.
    - **One evaluation table, one legend.**
@@ -47,7 +47,7 @@ Before showing the ADR, verify:
 
 1. **Context** — one short paragraph, no sentence restating a Decision Driver.
 2. **Decision Outcome** — opens with one sentence naming the option chosen, then bullets. No prose paragraph.
-3. **Costs** — every cost listed is one a rejected option would have avoided.
+3. **Consequences** — every bullet under Positive consequences and Negative consequences follows from the decision itself; a cost listed is one a rejected option would have avoided.
 4. **Merged-result read** — no sentence depends on the branch's own history; each either states the enabling fact instead, or links the commit.
 5. **Sections pure** — drivers are criteria only, options described only, verdicts only in Evaluation and Decision Outcome.
 

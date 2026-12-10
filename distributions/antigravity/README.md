@@ -21,7 +21,7 @@ plugins of yours instead of the `agy` line:
 
 The folder is renamed for the plugin, so the installed copy is called decision-records
 whether Antigravity names it after its folder or its manifest. Then start a new
-conversation. In the command line, `/hooks` lists the 2 commands the
+conversation. In the command line, `/hooks` lists the 5 commands the
 plugin registers.
 
 The hooks need `jq`. Without it every hook answers that it has nothing to say,
