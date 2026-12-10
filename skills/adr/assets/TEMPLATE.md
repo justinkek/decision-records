@@ -2,9 +2,9 @@
 
 Date: YYYY-MM-DD
 
-## Problem Statement
+## Decision Required
 
-Single sentence: what decision is needed.
+Decide [what] so that [why]. One sentence.
 
 ---
 
@@ -61,6 +61,14 @@ Then bullets, each leading with its claim in bold:
 - **Why the runner-up lost** - name it explicitly.
 
 No prose paragraphs. If a point needs more than two sentences it belongs in the Evaluation table.
+
+## Positive consequences
+
+-
+
+## Negative consequences
+
+-
 
 ## Links and resources
 

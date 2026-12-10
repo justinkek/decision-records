@@ -1,19 +1,19 @@
 {
-	"name": "decision-records",
-	"version": "0.1.0",
-	"description": "Write architecture decision records the same way in every project.",
-	"displayName": "decision-records",
-	"author": {
-		"name": "Justin Kek",
-		"email": "justinkekjq@gmail.com"
-	},
-	"license": "MIT",
-	"pi": {
-		"extensions": [
-			"./distributions/pi/src/index.ts"
-		],
-		"skills": [
-			"./distributions/pi/skills"
-		]
-	}
+  "name": "decision-records",
+  "version": "0.2.0",
+  "description": "Write architecture decision records the same way in every project.",
+  "displayName": "decision-records",
+  "author": {
+    "name": "Justin Kek",
+    "email": "justinkekjq@gmail.com"
+  },
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./distributions/pi/src/index.ts"
+    ],
+    "skills": [
+      "./distributions/pi/skills"
+    ]
+  }
 }
